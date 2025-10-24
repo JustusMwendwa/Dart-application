@@ -127,4 +127,4 @@ See how to combine multiple Dart utilities into a working mini-app
 👨‍💻 Author
 
 Justus Mwendwa
-ICT Trainer | Network Administrator | Dart Developer
+justusmwendwa022@gmail.com
